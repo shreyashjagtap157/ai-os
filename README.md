@@ -117,3 +117,10 @@ pytest -q tests/
 
 ## Status
 Early prototype with improved structure, command registry, and error handling. Core agent loop and UI shell functional.
+
+
+## Collaboration and licensing status
+
+This repository is a research prototype and has no root project licence file in the reviewed default branch. Until a licence and contributor terms are selected and published, please use issues for technical feedback, reproducible bug reports and architecture discussion only. Do not submit code, documentation, plugins, datasets or other material intended for redistribution.
+
+The plugin runner's process timeout and memory monitoring are best-effort resource controls, not a security boundary against hostile code. Do not treat Docker as a security guarantee without an explicit threat model and isolation validation. See [CONTRIBUTING.md](CONTRIBUTING.md) and [docs/LICENSING_STATUS.md](docs/LICENSING_STATUS.md).
